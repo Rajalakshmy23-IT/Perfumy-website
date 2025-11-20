@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: black;
+  color: white;
+  padding: 15px;
+}
+
+li, h1, ul {
+  display: inline;
+}
+
+ul {
+  margin-left: 60%;
+}
+
+li {
+  color: gray;
+  cursor: pointer;
+}
+
+li:hover {
+  color: white;
+}
+
+li a {
+  color: blue;
+  cursor: pointer;
+}
+
+li a:hover {
+  color: red;
+}
+
+input {
+  width: 60%;
+  padding: 15px;
+}
+
+.searchbar {
+  padding: 50px;
+  text-align: center;
+}
+
+.searchbar {
+  position: relative;
+  width: 60%;
+  margin: 20px auto;
+}
+
+.searchbar i {
+  position: absolute;
+  top: 42%;
+  left: 910px;
+  transform: translateX(-50%);
+  font-size: 20px;
+  color: gray;
+}
+
+.searchbar input {
+  width: 100%;
+  padding: 10px 10px 10px 40px;
+  border: 1px solid black;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 15px;
+}
+
+.fa-search {
+  color: gray;
+}
+
+.box {
+  border-color: black;
+  border-width: 2px;
+  border-style: solid;
+  display: inline-block;
+  width: 300px;
+}
+
+.box:hover {
+  background-color: black;
+  color: white;
+}
+
+p {
+  cursor: pointer;
+}
+
+.products {
+  text-align: center;
+}
+
+.about {
+  text-align: center;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.contact {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+.form-container {
+  width: 300px;
+  margin: 80px auto;
+  padding: 30px;
+  border: 1px solid gray;
+  border-radius: 8px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"] {
+  width: 90%;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.form-container input[type="submit"] {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.form-container p {
+  padding-top: 10px;
+}
